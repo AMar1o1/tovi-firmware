@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "product_id": "TV-R1",
+  "hardware_revision": "R1",
+  "latest_version": "1.0.0",
+  "minimum_supported_version": "1.0.0",
+  "ota_enabled": false,
+  "firmware": {
+    "url": null,
+    "sha256": null,
+    "size_bytes": null
+  },
+  "release_notes": "Initial TOVI R1 release. OTA delivery is not enabled yet.",
+  "channel": "stable"
+}
