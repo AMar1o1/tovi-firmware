@@ -2,11 +2,11 @@
   "schema_version": 1,
   "product_id": "TV-R1",
   "hardware_revision": "R1",
-  "latest_version": "1.0.2",
+  "latest_version": "1.1.1",
   "minimum_supported_version": "1.0.0",
   "ota_enabled": true,
-  "url": "https://github.com/AMar1o1/tovi-firmware/releases/download/v1.0.2/TOVI_R1_Firmware_1.0.2.ino.bin",
-  "sha256": "93cfd3e7cda2d4a89c81095d0b6cae0f7d6884dea02353ebe6f80cb24aafabcb",
-  "size_bytes": 1511440,
+  "url": "https://github.com/AMar1o1/tovi-firmware/releases/download/v1.1.1/TOVI_R1_Firmware_1.1.1.ino.bin",
+  "sha256": "111591968f456e234939dafe7c7e6f9b601ebef19270ca4f5f24ddb42ac85926",
+  "size_bytes": 1792064,
   "channel": "stable"
 }
